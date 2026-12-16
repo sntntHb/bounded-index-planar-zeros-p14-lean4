@@ -1,5 +1,7 @@
 # Resolution of Problem 14 from Bandura & Skaskiv (2015)
 
+[![Verify Lean 4](https://github.com/sntntHb/bounded-index-planar-zeros-p14-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/bounded-index-planar-zeros-p14-lean4/actions/workflows/verify.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25264842.svg)](https://doi.org/10.5281/zenodo.25264842)
+
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only%20(zero%20external)-brightgreen)](#verification)
 [![unsolved-science PR #4916](https://img.shields.io/badge/unsolved--science-PR%20%234916-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4916)
